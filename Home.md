@@ -1,1 +1,7 @@
-Welcome to the DifferentialWheeledRobotDev wiki!
+ROSで動かせる，独立差動2輪移動ロボットをつくる
+
+### Milestones
+ - 1: 設計，組み立て，モータ制御
+ - 2: ROSと繋げる
+ - 3: SLAM
+ - 4: ...
