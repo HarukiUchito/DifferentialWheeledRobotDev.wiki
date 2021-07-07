@@ -7,6 +7,7 @@
      - 3DCAD設計 (強度計算はしていない．．．)
        ![image](https://user-images.githubusercontent.com/14268883/124448045-f8a3b300-ddbc-11eb-9a68-1189c35ab63e.png)
      - 3Dプリンタで出力，組み立て
+       ![image](https://user-images.githubusercontent.com/14268883/124729552-80b7c300-df4b-11eb-8ef1-d951b61a9c63.jpg)  
      - インサートナットを入れるのが気持ちいい
  - 回路設計（という程でもないが．．．）
  - 速度制御 on Arduino
